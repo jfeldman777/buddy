@@ -1043,3 +1043,21 @@ footer {
     justify-content: center;
   }
 }
+
+/* Telegram channel block */
+aside.tg-channel{display:block;box-sizing:border-box;width:min(42rem,calc(100% - 2rem));max-width:100%;margin:2.5rem auto 2rem;padding:1rem 1.15rem;border:1px solid rgba(127,127,127,.35);border-radius:10px;background:rgba(127,127,127,.07);color:inherit;font-family:inherit;font-size:14px;line-height:1.5;text-align:left;clear:both;float:none;position:static;flex:none;grid-column:1/-1;overflow-wrap:anywhere}
+aside.tg-channel p.tg-channel__p{display:block;margin:0 0 .35rem;padding:0;max-width:none;font:inherit;color:inherit;text-align:inherit;text-indent:0;letter-spacing:normal;text-transform:none}
+aside.tg-channel p.tg-channel__title{font-size:15px;font-weight:700}
+aside.tg-channel p.tg-channel__title strong{font-weight:700;color:inherit}
+aside.tg-channel p.tg-channel__text{opacity:.85}
+aside.tg-channel p.tg-channel__cta{margin:.6rem 0 0}
+aside.tg-channel a.tg-channel__link{display:inline-block;box-sizing:border-box;margin:0;padding:.45rem .9rem;border:0;border-radius:999px;background:#1f7fb8;color:#fff;font-family:inherit;font-weight:600;font-size:14px;line-height:1.3;text-decoration:none;white-space:normal;text-transform:none;letter-spacing:normal;box-shadow:none;width:auto;height:auto}
+aside.tg-channel a.tg-channel__link:hover,aside.tg-channel a.tg-channel__link:focus-visible{background:#176a9c;color:#fff;text-decoration:none}
+a.tg-nav{color:#1f7fb8;font-weight:700}
+p.tg-nav-row{margin:.5rem 0 1rem}
+p.tg-nav-row a.tg-nav{display:inline-block;padding:.35rem .85rem;border:1px solid #1f7fb8;border-radius:999px;color:#1f7fb8;font-size:14px;font-weight:700;line-height:1.3;text-decoration:none;background:rgba(31,127,184,.08)}
+p.tg-mention{overflow-wrap:anywhere}
+@media (max-width:600px){aside.tg-channel{width:calc(100% - 1.5rem);margin:1.75rem auto 1.5rem;padding:.85rem .9rem}aside.tg-channel a.tg-channel__link{display:block;text-align:center;padding:.6rem .8rem}}
+@media print{aside.tg-channel,a.tg-nav,p.tg-nav-row{display:none!important}}
+main aside.tg-channel{width:100%;margin:24px 0 0}
+.hero p.tg-nav-row{margin:16px 0 0}

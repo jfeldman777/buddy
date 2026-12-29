@@ -48,6 +48,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Add the Telegram channel block to new pages
+        run: node tools/telegram-channel.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web
